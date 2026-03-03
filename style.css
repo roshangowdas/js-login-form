@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    background-image: url("background.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: antiquewhite;
+}
+
+.container {
+    height: 450px;
+    width: 350px;
+    border: 2px solid rgba(255, 255, 255, 0.363);
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.089);
+    backdrop-filter: blur(8px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 30px;
+    color: antiquewhite;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-name, .input-password {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+}
+
+label {
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.363);
+    background: rgba(255, 255, 255, 0.1);
+    color: antiquewhite;
+    outline: none;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.submit {
+    display: block;
+    margin: 20px auto 0;
+    padding: 10px 50px;
+    border-radius: 30px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.363);
+    color: antiquewhite;
+    transition: all 0.5s ease;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.submit:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+}
